@@ -37,6 +37,14 @@
 
 > 🎵 Los vídeos no llevan música. Añade la canción desde la biblioteca de TikTok o Instagram al publicar.
 
+## 🎥 Vídeo completo
+
+<div align="center">
+
+<!-- 👇 Borra esta línea y arrastra aquí el vídeo (nayeon_puente_pixel_github.mp4) desde el editor de GitHub 👇 -->
+
+</div>
+
 ## 💗 Qué hace
 
 - 🌉 Nayeon camina hacia la cámara por un puente atirantado, con la ciudad iluminada de noche al fondo.
@@ -143,7 +151,5 @@ Todos están al principio del archivo.
 🤍 💜 ❤️ 💙 🌉 💙 ❤️ 💜 🤍
 
 **ONE IN A MILLION** 🍭 **ONCE** 💗
-
-<sub>Nayeon, TWICE, MISAMO y sus logos pertenecen a JYP Entertainment. Este es un proyecto de fans sin fines comerciales.</sub>
 
 </div>
