@@ -41,9 +41,7 @@
 
 <div align="center">
 
-
-https://github.com/user-attachments/assets/8a14994c-1ce1-426c-9f49-6ce3023d09e1
-
+<!-- 👇 Borra esta línea y arrastra aquí el vídeo (nayeon_puente_pixel_github.mp4) desde el editor de GitHub 👇 -->
 
 </div>
 
@@ -56,34 +54,7 @@ https://github.com/user-attachments/assets/8a14994c-1ce1-426c-9f49-6ce3023d09e1
 - 🎈 En el puente hay mástiles con cables, barandilla con tubos LED, focos y globos de corazón.
 - 🔁 La versión limpia es un **bucle perfecto**: el último fotograma encaja con el primero.
 
-## 🛗 El vestíbulo TWICELAND
-
-La consola no es una terminal cualquiera: es el vestíbulo de un ascensor, con pared crema, letreros LED naranjas, suelo de damero y caramelos flotando.
-
-<div align="center">
-<img src="assets/consola.png" width="80%" alt="La consola TWICELAND">
-</div>
-
-| Pieza | Qué hace |
-|---|---|
-| 🚪 **Puertas del ascensor** | Por ellas sube el código, solo los trozos más chulos y a una velocidad que se puede leer |
-| 🎨 **Paleta con muestras** | Al lado de cada color de Nayeon sale un cuadradito con ese color |
-| 👧 **Tarjeta de la cabeza** | Junto a las letras que dibujan la cara aparece la cara ya pintada |
-| 💡 **Letrero LED** | "TWICELAND" en puntos de luz, con una flecha que parpadea a cada paso |
-| 🗂️ **Directorio de plantas** | Una planta por miembro. El ascensor sube de 1F a 9F durante el vídeo |
-| 🖥️ **Terminal** | Escribe lo que va dibujando y cuenta los pasos y los metros recorridos |
-| 🍫 **Placa MISAMO** | Mina · Sana · Momo |
-| 🍭 **Caramelos y Candy Bongs** | Suben flotando por delante de todo |
-
-### 🏢 Las plantas
-
-| Planta | Miembro | | Planta | Miembro | | Planta | Miembro |
-|:---:|---|---|:---:|---|---|:---:|---|
-| **9F** | Nayeon | | **6F** | Sana | | **3F** | Dahyun |
-| **8F** | Jeongyeon | | **5F** | Jihyo | | **2F** | Chaeyoung |
-| **7F** | Momo | | **4F** | Mina | | **1F** | Tzuyu |
-
-<sub>💡 Los nombres y el orden se cambian en la lista <code>PLANTAS</code> del script.</sub>
+> 🛗 El vídeo con consola está grabado con la consola **TWICELAND Lobby**.
 
 ## 👗 Los colores de Nayeon
 
