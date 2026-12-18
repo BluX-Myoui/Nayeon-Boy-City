@@ -41,7 +41,9 @@
 
 <div align="center">
 
-<!-- 👇 Borra esta línea y arrastra aquí el vídeo (nayeon_puente_pixel_github.mp4) desde el editor de GitHub 👇 -->
+
+https://github.com/user-attachments/assets/8a14994c-1ce1-426c-9f49-6ce3023d09e1
+
 
 </div>
 
